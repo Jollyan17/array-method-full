@@ -14,3 +14,9 @@ const products = [
 ];
 
 // your code
+const totalPrice = 
+products.reduce((total, product) => total + product.price, 0);
+console.log(totalPrice);
+
+
+

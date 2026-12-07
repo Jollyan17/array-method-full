@@ -4,7 +4,7 @@
 // - Chain filter and reduce.
 // - The price of one line is price * quantity.
 // - Log the total.
-//
+//codewars
 // Expected result:
 // 84
 
@@ -14,4 +14,9 @@ const cart = [
   { name: "Monitor", price: 60, quantity: 1, inStock: true },
 ];
 
-// your code
+// your code 
+
+const total = cart
+  .filter((item) => item.inStock)
+  .reduce((sum, item) => sum + item.price * item.quantity, 0);
+  console.log(total);
